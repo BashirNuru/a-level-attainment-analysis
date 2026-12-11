@@ -692,27 +692,33 @@ g.figure.savefig(OUT + 'v9_pairplot_clusters.png', bbox_inches='tight'); plt.sho
 md(r"""
 ### 8.10 Interactive charts (Plotly)
 Hover over any point for details; drag to zoom, double-click to reset, and click legend items to hide or show series.
-Both charts are also saved as standalone HTML files in `outputs/`.
+Each chart appears twice: first as a static image, which shows anywhere including GitHub, then as the interactive version, which needs Jupyter and an internet connection. Both are also saved as standalone HTML files in `outputs/`.
 """)
 code(r"""
 import plotly.express as px, plotly.io as pio
-pio.renderers.default = 'notebook'   # embeds plotly.js in the notebook so charts work offline
+from IPython.display import Image, display
+pio.renderers.default = 'notebook_connected'   # interactive in Jupyter (loads plotly.js from the web)
+def show_both(fig, name):
+    '''Show a static PNG (visible on GitHub and in any viewer), then the interactive chart.'''
+    png = fig.to_image(format='png', width=1100, height=fig.layout.height or 500, scale=1.5)
+    open(OUT + name + '.png', 'wb').write(png)
+    display(Image(png)); fig.show()
 fig_i = px.scatter(sf.reset_index(), x='pct_dis', y='va', size='cohort', color='profile', size_max=22, opacity=0.65,
                    color_discrete_map=cl_cols, hover_name='school_name',
                    hover_data={'la_name': True, 'sector': True, 'aps': ':.1f', 'va': ':.2f', 'pct_dis': ':.1f', 'cohort': True, 'profile': False},
                    labels={'pct_dis': '% of A level cohort disadvantaged', 'va': 'Value added', 'profile': 'Cluster', 'la_name': 'Local authority', 'aps': 'APS'},
                    title='Every state-funded sixth form, 2024/25: disadvantage vs value added', template='simple_white', height=600)
 fig_i.add_hline(y=0, line_dash='dash', line_color='#888')
-fig_i.write_html(OUT + 'interactive_institutions.html', include_plotlyjs='cdn'); fig_i.show()
+fig_i.write_html(OUT + 'interactive_institutions.html', include_plotlyjs='cdn'); show_both(fig_i, 'v10_interactive_institutions')
 """)
 code(r"""
 tl = rq1[['All students', 'Not disadvantaged', 'Disadvantaged']].reset_index().melt(id_vars='year', var_name='Group', value_name='APS').dropna()
 fig_t = px.line(tl, x='year', y='APS', color='Group', markers=True, template='simple_white', height=450,
                 color_discrete_map={'All students': PAL['blue'], 'Not disadvantaged': PAL['aqua'], 'Disadvantaged': PAL['orange']},
                 title='A level APS per entry, England 2016–2026 (hover for values)')
-fig_t.add_vrect(x0=2019.5, x1=2022.5, fillcolor='#eeeeee', opacity=0.6, line_width=0, annotation_text='pandemic grading', annotation_position='top left')
+fig_t.add_vrect(x0=2019.5, x1=2022.5, fillcolor='#eeeeee', opacity=0.6, line_width=0, layer='below', annotation_text='pandemic grading', annotation_position='top left')
 fig_t.update_layout(hovermode='x unified')
-fig_t.write_html(OUT + 'interactive_trend.html', include_plotlyjs='cdn'); fig_t.show()
+fig_t.write_html(OUT + 'interactive_trend.html', include_plotlyjs='cdn'); show_both(fig_t, 'v11_interactive_trend')
 """)
 
 md(r"""

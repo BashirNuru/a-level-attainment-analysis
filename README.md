@@ -28,7 +28,7 @@ A_level_attainment_project/
 │   ├── raw/        # put the unzipped DfE release here (data-guidance.txt included)
 │   └── processed/  # tidy CSVs used by the dashboard
 └── outputs/
-    ├── figures/      # 20 PNG charts
+    ├── figures/      # 22 PNG charts (incl. static copies of the 2 Plotly charts)
     ├── interactive/  # 2 Plotly HTML charts
     └── tables/       # result tables as CSV
 ```
@@ -43,7 +43,7 @@ The notebook already contains all outputs, so you can read it without running it
 
 ## Visualisations
 - **Core analysis (11 charts):** trend and gap; subject growth; grade index; Geography and History grade distributions; characteristic dot plot; regional dumbbell; sector box plots; disadvantage scatter with LOWESS; regression diagnostics; coefficient plot; clusters.
-- **Gallery (9 charts + 2 interactive):** A*/A heatmap; small multiples of entries; stacked grade distributions; regional heatmaps; distributions and violins; correlation matrix; value-added caterpillar plot with 95% CIs; results-vs-progress quadrants; cluster pair plot; Plotly scatter and trend.
+- **Gallery (9 charts + 2 interactive):** A*/A heatmap; small multiples of entries; stacked grade distributions; regional heatmaps; distributions and violins; correlation matrix; value-added caterpillar plot with 95% CIs; results-vs-progress quadrants; cluster pair plot; Plotly scatter and trend (each shown as a static image too, so it displays on GitHub).
 
 ## Limitations
 Small counts are suppressed by DfE, so about a quarter of state institutions have no disadvantage figure. Independent schools have no
