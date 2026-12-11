@@ -1,0 +1,6 @@
+# Raw DfE release (749 MB) - download separately, see README
+data/raw/*
+!data/raw/data-guidance.txt
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
