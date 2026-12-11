@@ -1,0 +1,7 @@
+sector,n,students,median_aps,mean_aps,sd_aps,median_va,median_pct_dis,median_grade
+Selective (grammar),158,25690.0,40.76,40.84,4.94,0.02,7.34,B
+Independent,462,36049.0,39.98,40.23,6.81,0.18,,B
+Sixth form college,120,69026.0,33.99,35.04,6.42,-0.01,14.12,C
+Comprehensive school,1611,144398.0,32.28,31.97,5.32,-0.06,14.56,C
+FE college,88,24119.0,27.58,26.92,5.06,-0.37,17.44,C
+UTC / studio,41,1753.0,26.48,26.64,6.44,-0.33,22.92,C

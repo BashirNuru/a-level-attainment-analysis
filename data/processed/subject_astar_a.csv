@@ -1,0 +1,772 @@
+year,subject,astar_a_pct
+2000,Accounting and finance,9.0
+2001,Accounting and finance,10.0
+2002,Accounting and finance,12.0
+2003,Accounting and finance,12.0
+2004,Accounting and finance,12.0
+2005,Accounting and finance,12.0
+2006,Accounting and finance,12.0
+2007,Accounting and finance,12.0
+2008,Accounting and finance,14.0
+2009,Accounting and finance,13.0
+2010,Accounting and finance,15.0
+2011,Accounting and finance,14.0
+2012,Accounting and finance,14.0
+2013,Accounting and finance,15.0
+2014,Accounting and finance,13.0
+2015,Accounting and finance,13.0
+2016,Accounting and finance,14.0
+2017,Accounting and finance,17.0
+2018,Accounting and finance,14.8
+2019,Accounting and finance,12.5
+2020,Accounting and finance,21.9
+2021,Accounting and finance,28.8
+2022,Accounting and finance,21.5
+2023,Accounting and finance,14.2
+2024,Accounting and finance,14.7
+2025,Accounting and finance,14.5
+2026,Accounting and finance,12.7
+2000,Art & design,23.0
+2001,Art & design,26.0
+2002,Art & design,27.0
+2003,Art & design,27.0
+2004,Art & design,27.0
+2005,Art & design,28.0
+2006,Art & design,29.0
+2007,Art & design,30.0
+2008,Art & design,30.0
+2009,Art & design,31.0
+2010,Art & design,31.0
+2011,Art & design,31.0
+2012,Art & design,30.0
+2013,Art & design,28.0
+2014,Art & design,28.0
+2015,Art & design,28.0
+2016,Art & design,28.0
+2017,Art & design,28.0
+2018,Art & design,28.3
+2019,Art & design,27.9
+2020,Art & design,41.3
+2021,Art & design,46.5
+2022,Art & design,38.8
+2023,Art & design,31.0
+2024,Art & design,32.3
+2025,Art & design,35.6
+2026,Art & design,35.2
+2000,Biology,18.0
+2001,Biology,19.0
+2002,Biology,21.0
+2003,Biology,22.0
+2004,Biology,22.0
+2005,Biology,23.0
+2006,Biology,25.0
+2007,Biology,26.0
+2008,Biology,27.0
+2009,Biology,28.0
+2010,Biology,28.0
+2011,Biology,28.0
+2012,Biology,29.0
+2013,Biology,29.0
+2014,Biology,28.0
+2015,Biology,28.0
+2016,Biology,28.0
+2017,Biology,27.0
+2018,Biology,26.1
+2019,Biology,24.3
+2020,Biology,36.7
+2021,Biology,43.6
+2022,Biology,34.4
+2023,Biology,26.6
+2024,Biology,28.2
+2025,Biology,28.8
+2026,Biology,28.3
+2000,Business studies,10.0
+2001,Business studies,11.0
+2002,Business studies,11.0
+2003,Business studies,13.0
+2004,Business studies,15.0
+2005,Business studies,16.0
+2006,Business studies,17.0
+2007,Business studies,18.0
+2008,Business studies,18.0
+2009,Business studies,19.0
+2010,Business studies,17.0
+2011,Business studies,17.0
+2012,Business studies,16.0
+2013,Business studies,16.0
+2014,Business studies,16.0
+2015,Business studies,15.0
+2016,Business studies,14.0
+2017,Business studies,15.0
+2018,Business studies,15.2
+2019,Business studies,14.8
+2020,Business studies,25.1
+2021,Business studies,31.6
+2022,Business studies,25.0
+2023,Business studies,15.8
+2024,Business studies,16.2
+2025,Business studies,16.9
+2026,Business studies,16.0
+2000,Chemistry,26.0
+2001,Chemistry,26.0
+2002,Chemistry,28.0
+2003,Chemistry,29.0
+2004,Chemistry,30.0
+2005,Chemistry,30.0
+2006,Chemistry,32.0
+2007,Chemistry,33.0
+2008,Chemistry,34.0
+2009,Chemistry,35.0
+2010,Chemistry,34.0
+2011,Chemistry,34.0
+2012,Chemistry,35.0
+2013,Chemistry,34.0
+2014,Chemistry,33.0
+2015,Chemistry,33.0
+2016,Chemistry,33.0
+2017,Chemistry,32.0
+2018,Chemistry,31.0
+2019,Chemistry,29.0
+2020,Chemistry,41.4
+2021,Chemistry,46.8
+2022,Chemistry,38.6
+2023,Chemistry,31.7
+2024,Chemistry,33.0
+2025,Chemistry,32.9
+2026,Chemistry,32.6
+2016,Chinese,44.0
+2017,Chinese,44.0
+2018,Chinese,44.0
+2019,Chinese,38.0
+2020,Chinese,79.4
+2021,Chinese,89.3
+2022,Chinese,70.7
+2023,Chinese,45.9
+2024,Chinese,63.9
+2025,Chinese,75.0
+2026,Chinese,65.9
+2016,Classical greek,91.0
+2017,Classical greek,90.0
+2018,Classical greek,76.9
+2019,Classical greek,79.2
+2020,Classical greek,93.0
+2021,Classical greek,97.5
+2022,Classical greek,93.0
+2023,Classical greek,91.2
+2024,Classical greek,91.5
+2025,Classical greek,88.8
+2026,Classical greek,81.5
+2000,Computer science,9.0
+2001,Computer science,10.0
+2002,Computer science,12.0
+2003,Computer science,12.0
+2004,Computer science,14.0
+2005,Computer science,15.0
+2006,Computer science,16.0
+2007,Computer science,16.0
+2008,Computer science,17.0
+2009,Computer science,17.0
+2010,Computer science,17.0
+2011,Computer science,17.0
+2012,Computer science,16.0
+2013,Computer science,17.0
+2014,Computer science,17.0
+2015,Computer science,16.0
+2016,Computer science,17.0
+2017,Computer science,17.0
+2018,Computer science,18.1
+2019,Computer science,18.2
+2020,Computer science,35.7
+2021,Computer science,43.8
+2022,Computer science,35.2
+2023,Computer science,22.1
+2024,Computer science,24.3
+2025,Computer science,25.5
+2026,Computer science,25.8
+2000,Design & technology,14.0
+2001,Design & technology,15.0
+2002,Design & technology,13.0
+2003,Design & technology,15.0
+2004,Design & technology,15.0
+2005,Design & technology,16.0
+2006,Design & technology,17.0
+2007,Design & technology,18.0
+2008,Design & technology,19.0
+2009,Design & technology,18.0
+2010,Design & technology,18.0
+2011,Design & technology,18.0
+2012,Design & technology,17.0
+2013,Design & technology,18.0
+2014,Design & technology,18.0
+2015,Design & technology,17.0
+2016,Design & technology,17.0
+2017,Design & technology,18.0
+2018,Design & technology,18.6
+2019,Design & technology,16.4
+2020,Design & technology,32.7
+2021,Design & technology,42.0
+2022,Design & technology,30.7
+2023,Design & technology,17.5
+2024,Design & technology,19.9
+2025,Design & technology,19.8
+2026,Design & technology,19.8
+2000,Drama,14.0
+2001,Drama,15.0
+2002,Drama,16.0
+2003,Drama,14.0
+2004,Drama,15.0
+2005,Drama,18.0
+2006,Drama,19.0
+2007,Drama,20.0
+2008,Drama,21.0
+2009,Drama,19.0
+2010,Drama,19.0
+2011,Drama,18.0
+2012,Drama,16.0
+2013,Drama,16.0
+2014,Drama,15.0
+2015,Drama,16.0
+2016,Drama,16.0
+2017,Drama,17.0
+2018,Drama,18.4
+2019,Drama,18.4
+2020,Drama,39.3
+2021,Drama,48.4
+2022,Drama,39.2
+2023,Drama,21.6
+2024,Drama,22.9
+2025,Drama,23.8
+2026,Drama,23.7
+2000,Economics,21.0
+2001,Economics,22.0
+2002,Economics,28.0
+2003,Economics,32.0
+2004,Economics,33.0
+2005,Economics,34.0
+2006,Economics,36.0
+2007,Economics,36.0
+2008,Economics,38.0
+2009,Economics,38.0
+2010,Economics,38.0
+2011,Economics,38.0
+2012,Economics,36.0
+2013,Economics,34.0
+2014,Economics,34.0
+2015,Economics,32.0
+2016,Economics,31.0
+2017,Economics,32.0
+2018,Economics,31.2
+2019,Economics,29.8
+2020,Economics,41.0
+2021,Economics,46.5
+2022,Economics,39.1
+2023,Economics,30.4
+2024,Economics,31.8
+2025,Economics,31.1
+2026,Economics,30.7
+2016,English language,11.0
+2017,English language,10.0
+2018,English language,11.1
+2019,English language,11.6
+2020,English language,21.7
+2021,English language,27.4
+2022,English language,22.9
+2023,English language,12.8
+2024,English language,12.1
+2025,English language,13.5
+2026,English language,12.8
+2016,English language & literature,13.0
+2017,English language & literature,12.0
+2018,English language & literature,12.7
+2019,English language & literature,12.8
+2020,English language & literature,23.5
+2021,English language & literature,31.0
+2022,English language & literature,25.7
+2023,English language & literature,15.1
+2024,English language & literature,14.9
+2025,English language & literature,15.9
+2026,English language & literature,14.9
+2016,English literature,26.0
+2017,English literature,26.0
+2018,English literature,24.7
+2019,English literature,25.3
+2020,English literature,37.7
+2021,English literature,44.0
+2022,English literature,37.6
+2023,English literature,26.4
+2024,English literature,26.1
+2025,English literature,26.0
+2026,English literature,25.7
+2000,French,24.0
+2001,French,25.0
+2002,French,29.0
+2003,French,31.0
+2004,French,33.0
+2005,French,33.0
+2006,French,35.0
+2007,French,37.0
+2008,French,38.0
+2009,French,39.0
+2010,French,40.0
+2011,French,41.0
+2012,French,41.0
+2013,French,40.0
+2014,French,39.0
+2015,French,39.0
+2016,French,39.0
+2017,French,40.0
+2018,French,39.7
+2019,French,37.0
+2020,French,53.5
+2021,French,59.6
+2022,French,50.9
+2023,French,38.4
+2024,French,40.6
+2025,French,40.4
+2026,French,39.8
+2000,Further mathematics,50.0
+2001,Further mathematics,51.0
+2002,Further mathematics,63.0
+2003,Further mathematics,61.0
+2004,Further mathematics,59.0
+2005,Further mathematics,59.0
+2006,Further mathematics,58.0
+2007,Further mathematics,57.0
+2008,Further mathematics,58.0
+2009,Further mathematics,59.0
+2010,Further mathematics,59.0
+2011,Further mathematics,59.0
+2012,Further mathematics,58.0
+2013,Further mathematics,58.0
+2014,Further mathematics,58.0
+2015,Further mathematics,58.0
+2016,Further mathematics,58.0
+2017,Further mathematics,59.0
+2018,Further mathematics,59.1
+2019,Further mathematics,54.0
+2020,Further mathematics,70.7
+2021,Further mathematics,74.7
+2022,Further mathematics,67.8
+2023,Further mathematics,59.0
+2024,Further mathematics,59.3
+2025,Further mathematics,59.2
+2026,Further mathematics,59.5
+2000,General studies,12.0
+2001,General studies,13.0
+2002,General studies,12.0
+2003,General studies,12.0
+2004,General studies,12.0
+2005,General studies,11.0
+2006,General studies,12.0
+2007,General studies,13.0
+2008,General studies,13.0
+2009,General studies,13.0
+2010,General studies,13.0
+2011,General studies,13.0
+2012,General studies,13.0
+2013,General studies,13.0
+2014,General studies,13.0
+2015,General studies,14.0
+2016,General studies,14.0
+2017,General studies,13.0
+2018,General studies,11.8
+2019,General studies,12.2
+2000,Geography,18.0
+2001,Geography,19.0
+2002,Geography,20.0
+2003,Geography,23.0
+2004,Geography,24.0
+2005,Geography,25.0
+2006,Geography,26.0
+2007,Geography,28.0
+2008,Geography,29.0
+2009,Geography,31.0
+2010,Geography,31.0
+2011,Geography,31.0
+2012,Geography,30.0
+2013,Geography,30.0
+2014,Geography,29.0
+2015,Geography,29.0
+2016,Geography,27.0
+2017,Geography,27.0
+2018,Geography,25.1
+2019,Geography,24.2
+2020,Geography,35.8
+2021,Geography,41.1
+2022,Geography,33.7
+2023,Geography,24.4
+2024,Geography,25.1
+2025,Geography,25.1
+2026,Geography,24.9
+2000,German,29.0
+2001,German,29.0
+2002,German,30.0
+2003,German,30.0
+2004,German,32.0
+2005,German,35.0
+2006,German,37.0
+2007,German,37.0
+2008,German,38.0
+2009,German,40.0
+2010,German,40.0
+2011,German,41.0
+2012,German,40.0
+2013,German,40.0
+2014,German,40.0
+2015,German,39.0
+2016,German,40.0
+2017,German,41.0
+2018,German,38.8
+2019,German,39.9
+2020,German,57.9
+2021,German,67.4
+2022,German,58.0
+2023,German,44.4
+2024,German,47.6
+2025,German,47.6
+2026,German,45.8
+2000,Government and politics,23.0
+2001,Government and politics,22.0
+2002,Government and politics,27.0
+2003,Government and politics,29.0
+2004,Government and politics,29.0
+2005,Government and politics,29.0
+2006,Government and politics,32.0
+2007,Government and politics,34.0
+2008,Government and politics,35.0
+2009,Government and politics,36.0
+2010,Government and politics,35.0
+2011,Government and politics,33.0
+2012,Government and politics,32.0
+2013,Government and politics,31.0
+2014,Government and politics,29.0
+2015,Government and politics,29.0
+2016,Government and politics,28.0
+2017,Government and politics,28.0
+2018,Government and politics,28.6
+2019,Government and politics,26.9
+2020,Government and politics,39.8
+2021,Government and politics,46.2
+2022,Government and politics,40.3
+2023,Government and politics,28.6
+2024,Government and politics,29.6
+2025,Government and politics,29.4
+2026,Government and politics,27.6
+2000,History,18.0
+2001,History,19.0
+2002,History,20.0
+2003,History,23.0
+2004,History,24.0
+2005,History,23.0
+2006,History,24.0
+2007,History,25.0
+2008,History,25.0
+2009,History,26.0
+2010,History,27.0
+2011,History,28.0
+2012,History,27.0
+2013,History,26.0
+2014,History,26.0
+2015,History,25.0
+2016,History,24.0
+2017,History,24.0
+2018,History,24.1
+2019,History,23.4
+2020,History,36.7
+2021,History,42.9
+2022,History,35.5
+2023,History,25.0
+2024,History,25.2
+2025,History,26.1
+2026,History,25.2
+2000,ICT,5.0
+2001,ICT,5.0
+2002,ICT,6.0
+2003,ICT,6.0
+2004,ICT,7.0
+2005,ICT,7.0
+2006,ICT,8.0
+2007,ICT,7.0
+2008,ICT,7.0
+2009,ICT,8.0
+2010,ICT,9.0
+2011,ICT,10.0
+2012,ICT,10.0
+2013,ICT,10.0
+2014,ICT,9.0
+2015,ICT,9.0
+2016,ICT,9.0
+2017,ICT,9.0
+2018,ICT,9.0
+2019,ICT,4.2
+2016,Italian,47.0
+2017,Italian,46.0
+2018,Italian,44.6
+2019,Italian,73.0
+2020,Italian,75.2
+2021,Italian,81.2
+2022,Italian,78.5
+2023,Italian,71.6
+2024,Italian,76.1
+2025,Italian,78.4
+2026,Italian,79.2
+2016,Latin,67.0
+2017,Latin,69.0
+2018,Latin,67.0
+2019,Latin,65.4
+2020,Latin,85.1
+2021,Latin,91.0
+2022,Latin,81.4
+2023,Latin,68.1
+2024,Latin,66.7
+2025,Latin,67.5
+2026,Latin,66.3
+2000,Law,11.0
+2001,Law,12.0
+2002,Law,14.0
+2003,Law,17.0
+2004,Law,18.0
+2005,Law,17.0
+2006,Law,20.0
+2007,Law,21.0
+2008,Law,21.0
+2009,Law,21.0
+2010,Law,20.0
+2011,Law,19.0
+2012,Law,18.0
+2013,Law,18.0
+2014,Law,18.0
+2015,Law,19.0
+2016,Law,17.0
+2017,Law,19.0
+2018,Law,18.1
+2019,Law,16.7
+2020,Law,26.7
+2021,Law,31.5
+2022,Law,25.1
+2023,Law,16.8
+2024,Law,17.1
+2025,Law,17.3
+2026,Law,17.2
+2016,Maths,44.0
+2017,Maths,44.0
+2018,Maths,44.1
+2019,Maths,41.4
+2020,Maths,49.3
+2021,Maths,54.3
+2022,Maths,47.9
+2023,Maths,41.9
+2024,Maths,42.5
+2025,Maths,42.4
+2026,Maths,42.7
+2000,Media film tv,9.0
+2001,Media film tv,11.0
+2002,Media film tv,11.0
+2003,Media film tv,12.0
+2004,Media film tv,13.0
+2005,Media film tv,12.0
+2006,Media film tv,13.0
+2007,Media film tv,14.0
+2008,Media film tv,13.0
+2009,Media film tv,13.0
+2010,Media film tv,12.0
+2011,Media film tv,11.0
+2012,Media film tv,11.0
+2013,Media film tv,11.0
+2014,Media film tv,10.0
+2015,Media film tv,10.0
+2016,Media film tv,10.0
+2017,Media film tv,11.0
+2018,Media film tv,11.6
+2019,Media film tv,10.7
+2020,Media film tv,22.0
+2021,Media film tv,27.7
+2022,Media film tv,22.2
+2023,Media film tv,12.1
+2024,Media film tv,12.4
+2025,Media film tv,14.4
+2026,Media film tv,14.3
+2000,Physical education,11.0
+2001,Physical education,12.0
+2002,Physical education,12.0
+2003,Physical education,12.0
+2004,Physical education,13.0
+2005,Physical education,13.0
+2006,Physical education,15.0
+2007,Physical education,16.0
+2008,Physical education,17.0
+2009,Physical education,18.0
+2010,Physical education,17.0
+2011,Physical education,16.0
+2012,Physical education,16.0
+2013,Physical education,16.0
+2014,Physical education,16.0
+2015,Physical education,16.0
+2016,Physical education,18.0
+2017,Physical education,18.0
+2018,Physical education,16.6
+2019,Physical education,16.6
+2020,Physical education,32.4
+2021,Physical education,43.3
+2022,Physical education,32.8
+2023,Physical education,18.4
+2024,Physical education,18.9
+2025,Physical education,19.0
+2026,Physical education,20.1
+2000,Physics,25.0
+2001,Physics,25.0
+2002,Physics,27.0
+2003,Physics,27.0
+2004,Physics,29.0
+2005,Physics,29.0
+2006,Physics,30.0
+2007,Physics,32.0
+2008,Physics,32.0
+2009,Physics,33.0
+2010,Physics,33.0
+2011,Physics,34.0
+2012,Physics,33.0
+2013,Physics,32.0
+2014,Physics,32.0
+2015,Physics,32.0
+2016,Physics,31.0
+2017,Physics,30.0
+2018,Physics,29.7
+2019,Physics,28.1
+2020,Physics,40.4
+2021,Physics,45.6
+2022,Physics,39.0
+2023,Physics,31.5
+2024,Physics,32.3
+2025,Physics,33.0
+2026,Physics,33.0
+2016,Polish,60.0
+2017,Polish,59.0
+2018,Polish,58.0
+2019,Polish,59.4
+2020,Polish,63.6
+2021,Polish,77.6
+2022,Polish,69.6
+2023,Polish,53.5
+2024,Polish,55.0
+2025,Polish,55.8
+2026,Polish,54.6
+2000,Psychology,13.0
+2001,Psychology,14.0
+2002,Psychology,16.0
+2003,Psychology,18.0
+2004,Psychology,18.0
+2005,Psychology,18.0
+2006,Psychology,18.0
+2007,Psychology,19.0
+2008,Psychology,20.0
+2009,Psychology,20.0
+2010,Psychology,19.0
+2011,Psychology,19.0
+2012,Psychology,18.0
+2013,Psychology,18.0
+2014,Psychology,18.0
+2015,Psychology,18.0
+2016,Psychology,19.0
+2017,Psychology,19.0
+2018,Psychology,18.1
+2019,Psychology,17.0
+2020,Psychology,28.8
+2021,Psychology,36.8
+2022,Psychology,29.0
+2023,Psychology,19.3
+2024,Psychology,19.9
+2025,Psychology,19.9
+2026,Psychology,20.4
+2000,Religious studies,16.0
+2001,Religious studies,18.0
+2002,Religious studies,22.0
+2003,Religious studies,24.0
+2004,Religious studies,26.0
+2005,Religious studies,26.0
+2006,Religious studies,27.0
+2007,Religious studies,28.0
+2008,Religious studies,27.0
+2009,Religious studies,27.0
+2010,Religious studies,28.0
+2011,Religious studies,28.0
+2012,Religious studies,26.0
+2013,Religious studies,26.0
+2014,Religious studies,26.0
+2015,Religious studies,25.0
+2016,Religious studies,24.0
+2017,Religious studies,24.0
+2018,Religious studies,22.9
+2019,Religious studies,21.9
+2020,Religious studies,36.0
+2021,Religious studies,43.6
+2022,Religious studies,36.2
+2023,Religious studies,25.9
+2024,Religious studies,26.1
+2025,Religious studies,26.3
+2026,Religious studies,25.7
+2016,Russian,89.0
+2017,Russian,88.0
+2018,Russian,89.4
+2019,Russian,87.8
+2020,Russian,91.9
+2021,Russian,93.1
+2022,Russian,90.8
+2023,Russian,95.1
+2024,Russian,95.5
+2025,Russian,94.4
+2026,Russian,94.9
+2000,Sociology,14.0
+2001,Sociology,15.0
+2002,Sociology,16.0
+2003,Sociology,18.0
+2004,Sociology,19.0
+2005,Sociology,19.0
+2006,Sociology,21.0
+2007,Sociology,22.0
+2008,Sociology,22.0
+2009,Sociology,21.0
+2010,Sociology,20.0
+2011,Sociology,20.0
+2012,Sociology,18.0
+2013,Sociology,18.0
+2014,Sociology,19.0
+2015,Sociology,18.0
+2016,Sociology,19.0
+2017,Sociology,20.0
+2018,Sociology,18.8
+2019,Sociology,18.5
+2020,Sociology,27.4
+2021,Sociology,31.9
+2022,Sociology,26.5
+2023,Sociology,19.0
+2024,Sociology,18.4
+2025,Sociology,19.5
+2026,Sociology,19.0
+2000,Spanish,25.0
+2001,Spanish,27.0
+2002,Spanish,31.0
+2003,Spanish,34.0
+2004,Spanish,35.0
+2005,Spanish,37.0
+2006,Spanish,37.0
+2007,Spanish,39.0
+2008,Spanish,40.0
+2009,Spanish,40.0
+2010,Spanish,39.0
+2011,Spanish,39.0
+2012,Spanish,38.0
+2013,Spanish,37.0
+2014,Spanish,37.0
+2015,Spanish,36.0
+2016,Spanish,36.0
+2017,Spanish,38.0
+2018,Spanish,36.6
+2019,Spanish,35.4
+2020,Spanish,54.1
+2021,Spanish,63.1
+2022,Spanish,51.1
+2023,Spanish,36.1
+2024,Spanish,37.4
+2025,Spanish,36.8
+2026,Spanish,35.0
